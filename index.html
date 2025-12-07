@@ -1,0 +1,82 @@
+<html>
+<head>
+<title>registration form</title>
+<style>
+body{
+text-align:center;
+font-family:Arial;
+background:#eee;
+}
+form{
+width:250px;
+bacground:#fff;
+padding:15px;
+margin:15px;
+}
+input,button{
+width:100%
+padding:10px;
+margin:10px;
+}
+button{
+background:white;
+color:green;
+}
+</style>
+</head>
+<body>
+<form>
+<input type="text" placeholder="username" required>
+<input type="password" placeholder="password" requires>
+<input type="password" placeholder="confirm password" required>
+<button id="btn" onClick="reg()">register</button>
+<p id="msg"></p>
+</form>
+</body>
+<script>
+fun reg(){
+document.getElementById("msg").innerHTML="registration successfull"
+</script>
+</html><html>
+<head>
+<title>Registration Form</title>
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#eee;
+}
+form{
+    width:250px;
+    background:#fff;
+    padding:15px;
+    margin:15px auto;
+}
+input, button{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+button{
+    background:white;
+    color:green;
+}
+</style>
+</head>
+<body>
+<form>
+    <input type="text" placeholder="username" required>
+    <input type="password" placeholder="password" required>
+    <input type="password" placeholder="confirm password" required>
+    <button type="button" id="btn" onclick="reg()">Register</button>
+    <p id="msg"></p>
+</form>
+
+<script>
+function reg(){
+    document.getElementById("msg").innerHTML = "Registration successful!";
+}
+</script>
+
+</body>
+</html>
