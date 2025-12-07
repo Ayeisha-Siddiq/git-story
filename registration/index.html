@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>registration form</title>
+<style>
+body{
+text-align:center;
+font-family:Arial;
+background:#eee;
+}
+form{
+width:250px;
+bacground:#fff;
+padding:15px;
+margin:15px;
+}
+input,button{
+width:100%
+padding:10px;
+margin:10px;
+}
+button{
+background:white;
+color:green;
+}
+</style>
+</head>
+<body>
+<form>
+<input type="text" placeholder="username" required>
+<input type="password" placeholder="password" requires>
+<input type="password" placeholder="confirm password" required>
+<button id="btn" onClick="reg()">register</button>
+<p id="msg"></p>
+</form>
+</body>
+<script>
+fun reg(){
+document.getElementById("msg").innerHTML="registration successfull"
+</script>
+</html>
